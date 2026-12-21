@@ -1,11 +1,12 @@
 {
   "name": "hairline-ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Hairline UI for Claude: the hosted Hairline UI MCP server (search, docs and source for 300+ shadcn/ui components and icons) plus a skill for installing them through the shadcn registry.",
   "author": {
-    "name": "Harshit"
+    "name": "Harshit",
+    "url": "https://github.com/xdominator365"
   },
-  "homepage": "https://hairlineui.com",
+  "homepage": "https://github.com/xdominator365/claude-ui-stack/tree/main/plugins/hairline-ui",
   "keywords": [
     "hairline-ui",
     "shadcn",
@@ -19,5 +20,7 @@
       "type": "http",
       "url": "https://hairlineui.com/api/mcp"
     }
-  }
+  },
+  "license": "MIT",
+  "repository": "https://github.com/xdominator365/claude-ui-stack"
 }

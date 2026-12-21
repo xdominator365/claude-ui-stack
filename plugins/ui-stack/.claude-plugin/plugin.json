@@ -1,7 +1,18 @@
 {
   "name": "ui-stack",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Harshit's default UI/UX workflow: decides when to use Hallmark, Astryx, Hairline UI, 21st.dev and unslop-ui on any UI task.",
-  "author": { "name": "Harshit" },
-  "keywords": ["ui", "ux", "design", "workflow"]
+  "author": {
+    "name": "Harshit",
+    "url": "https://github.com/xdominator365"
+  },
+  "keywords": [
+    "ui",
+    "ux",
+    "design",
+    "workflow"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/xdominator365/claude-ui-stack",
+  "homepage": "https://github.com/xdominator365/claude-ui-stack"
 }
