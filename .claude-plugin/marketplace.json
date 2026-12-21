@@ -1,0 +1,68 @@
+{
+  "name": "harshit-ui-kit",
+  "description": "Default UI/UX stack for Claude Code projects: Astryx, Hairline UI, 21st.dev, Hallmark, unslop-ui",
+  "owner": {
+    "name": "Harshit"
+  },
+  "plugins": [
+    {
+      "name": "astryx",
+      "source": "./plugins/astryx",
+      "description": "Astryx design system for Claude: the official Astryx skill plus the Astryx MCP connector (hosted docs server).",
+      "category": "development",
+      "keywords": [
+        "astryx",
+        "design-system",
+        "ui",
+        "react",
+        "mcp"
+      ]
+    },
+    {
+      "name": "hairline-ui",
+      "source": "./plugins/hairline-ui",
+      "description": "Hairline UI MCP connector (300+ shadcn/ui components and icons) plus an install skill.",
+      "category": "development",
+      "keywords": [
+        "hairline-ui",
+        "shadcn",
+        "ui",
+        "mcp"
+      ]
+    },
+    {
+      "name": "21st",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/21st-dev/claude-code-plugin.git",
+        "path": "plugins/21st"
+      },
+      "description": "Official 21st.dev plugin (upstream): 21st MCP (12k+ React/shadcn components, OAuth sign-in) plus its skills.",
+      "category": "development"
+    },
+    {
+      "name": "hallmark",
+      "source": {
+        "source": "github",
+        "repo": "nutlope/hallmark"
+      },
+      "description": "Official Hallmark design skill (upstream): new pages that look designed, not generated.",
+      "category": "design"
+    },
+    {
+      "name": "unslop-ui",
+      "source": {
+        "source": "github",
+        "repo": "felipebasurto/unslop-ui"
+      },
+      "description": "Official unslop-ui skill (upstream): strips AI-tell copy and chrome as a final pass.",
+      "category": "design"
+    },
+    {
+      "name": "ui-stack",
+      "source": "./plugins/ui-stack",
+      "description": "Default UI/UX workflow that ties the other five plugins together.",
+      "category": "development"
+    }
+  ]
+}

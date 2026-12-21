@@ -1,0 +1,24 @@
+{
+  "name": "astryx",
+  "version": "0.1.0",
+  "description": "Astryx design system for Claude: the official Astryx skill (from meta/astryx) plus the Astryx MCP connector.",
+  "author": {
+    "name": "Harshit"
+  },
+  "homepage": "https://astryx.atmeta.com",
+  "repository": "https://github.com/meta/astryx",
+  "license": "MIT",
+  "keywords": [
+    "astryx",
+    "design-system",
+    "ui",
+    "react",
+    "mcp"
+  ],
+  "mcpServers": {
+    "astryx": {
+      "type": "http",
+      "url": "https://astryx.atmeta.com/mcp"
+    }
+  }
+}
