@@ -2,7 +2,8 @@
   "name": "harshit-ui-kit",
   "description": "Default UI/UX stack for Claude Code projects: Astryx, Hairline UI, 21st.dev, Hallmark, unslop-ui",
   "owner": {
-    "name": "Harshit"
+    "name": "Harshit",
+    "url": "https://github.com/xdominator365"
   },
   "plugins": [
     {

@@ -1,12 +1,13 @@
 {
   "name": "astryx",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Astryx design system for Claude: the official Astryx skill (from meta/astryx) plus the Astryx MCP connector.",
   "author": {
-    "name": "Harshit"
+    "name": "Harshit",
+    "url": "https://github.com/xdominator365"
   },
-  "homepage": "https://astryx.atmeta.com",
-  "repository": "https://github.com/meta/astryx",
+  "homepage": "https://github.com/xdominator365/claude-ui-stack/tree/main/plugins/astryx",
+  "repository": "https://github.com/xdominator365/claude-ui-stack",
   "license": "MIT",
   "keywords": [
     "astryx",
@@ -20,5 +21,6 @@
       "type": "http",
       "url": "https://astryx.atmeta.com/mcp"
     }
-  }
+  },
+  "privacyPolicyUrl": "https://www.meta.com/legal/privacy-policy/"
 }
