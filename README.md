@@ -46,7 +46,16 @@ You can also sign in from inside Claude Code: run `claude` in a terminal, type `
 
 Check that everything is in place with `claude plugin list` and `claude mcp list`. `astryx` and `hairline-ui` should say *connected*. `21st` says *connected* after you sign in.
 
-**Update later:** `claude plugin marketplace update harshit-ui-kit`. **Remove:** `claude plugin uninstall <name>@harshit-ui-kit`.
+**Update later.** Refresh the marketplace, then update each plugin you installed:
+
+```sh
+claude plugin marketplace update harshit-ui-kit
+for p in ui-stack astryx hairline-ui 21st hallmark unslop-ui; do claude plugin update $p@harshit-ui-kit; done
+```
+
+The first command only refreshes the list of plugins. To update a single plugin, run `claude plugin update <name>@harshit-ui-kit`. Start a new Claude Code session afterwards to use the new versions.
+
+**Remove:** `claude plugin uninstall <name>@harshit-ui-kit`.
 
 ---
 
@@ -121,6 +130,7 @@ This repository collects nothing. The MCP servers belong to their owners, and ea
 | 21st says *needs authentication* | Run `claude mcp login plugin:21st:21st` in a terminal. |
 | 21st shows *failed* | If you also added 21st by hand earlier (`claude mcp add 21st ...` or the old `@21st-dev/magic`), remove that copy with `claude mcp remove 21st`. |
 | `astryx: command not found` | `npm i -g @astryxdesign/cli` |
+| A plugin stays on an old version | Run `claude plugin marketplace update harshit-ui-kit`, then `claude plugin update <name>@harshit-ui-kit`, and start a new session. |
 | A skill doesn't trigger | Call it by name, for example `/hallmark:hallmark landing page for a coffee shop`. |
 
 ## Where each plugin comes from
